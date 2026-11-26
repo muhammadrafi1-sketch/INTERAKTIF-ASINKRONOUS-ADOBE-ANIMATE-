@@ -1,0 +1,5 @@
+PERSIB BANDUNG - CHAMPIONS EDITION
+
+Media interaktif ini menampilkan momen kebanggaan Persib Bandung sebagai juara BRI Super League 2025/26. Gunakan C1-C3 untuk mengatur musik, C4-C6 untuk memutar video selebrasi dan pertandingan, C7-C8 untuk menampilkan teks, serta C9-C10 untuk menampilkan poster.
+
+Semua media dikendalikan oleh ActionScript 3.0 secara asinkronous, tanpa bergantung pada playhead timeline.
